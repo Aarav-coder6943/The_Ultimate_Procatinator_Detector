@@ -1,0 +1,49 @@
+# The Ultimate Procatinator Detector
+
+A desktop procrastination monitor that tracks your active windows, scores how procrastinatory your activity is, roasts you for it, and keeps stats and achievements over time.
+
+## Features
+
+- **Active-window tracking** — monitors which application has focus (psutil / pywin32)
+- **Procrastination scoring** — categorises apps and scores your browsing/work patterns
+- **Roasts** — the app talks back when your score climbs
+- **Achievements & stats** — progress tracked in a local SQLite database
+- **Dashboard** — PySide6 UI with live stats
+
+## Tech Stack
+
+Python 3.10+, PySide6, psutil, pywin32 (Windows)
+
+## Getting Started
+
+```bat
+setup.bat
+```
+
+This creates a virtual environment and installs PySide6, psutil and pywin32.
+
+Then launch:
+
+```bat
+run.bat
+```
+
+(`setup.bat` / `run.bat` — entry point is `run.py` → `app/main.py`.)
+
+## Project Layout
+
+```
+The_Ultimate_Procatinator_Detector/
+├── run.py              # Entry point
+├── setup.bat           # One-time environment setup
+├── run.bat             # Launch
+├── requirements.txt
+└── app/
+    ├── main.py         # App bootstrap
+    ├── ...             # tracking, scoring, UI modules
+```
+
+## Notes
+
+- **Windows only** (relies on win32 APIs for window titles).
+- The tracker stores its database locally; nothing leaves your machine.
