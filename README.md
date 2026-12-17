@@ -47,3 +47,7 @@ The_Ultimate_Procatinator_Detector/
 
 - **Windows only** (relies on win32 APIs for window titles).
 - The tracker stores its database locally; nothing leaves your machine.
+
+---
+
+**About the author:** I'm Aarav, a 15-year-old developer, and this project is one of my self-taught experiments. Found a bug or have an idea? Open an issue â€” I'd love to hear it.
