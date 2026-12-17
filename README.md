@@ -43,6 +43,18 @@ The_Ultimate_Procatinator_Detector/
     ├── ...             # tracking, scoring, UI modules
 ```
 
+## How it works
+
+```mermaid
+graph LR
+    W["Active window tracker<br/>psutil / pywin32"] --> S["Procrastination scorer<br/>app categories + browsing patterns"]
+    S --> R["Roast engine"]
+    S --> DB[("SQLite<br/>stats & achievements")]
+    S --> UI["PySide6 dashboard<br/>live score, toasts, roasts"]
+    R --> UI
+    DB --> UI
+```
+
 ## Notes
 
 - **Windows only** (relies on win32 APIs for window titles).
